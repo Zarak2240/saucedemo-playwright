@@ -1,6 +1,6 @@
 # Sauce Demo: Playwright test suite
 
-![Playwright Tests](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/Zarak2240/saucedemo-playwright/actions/workflows/playwright.yml/badge.svg)
 
 Automated end-to-end tests for [Sauce Demo](https://www.saucedemo.com), a public practice shop for testers. Built with Playwright and TypeScript, using the Page Object pattern, and run in CI with GitHub Actions on desktop Chrome and a mobile Safari (iPhone 13) profile.
 
