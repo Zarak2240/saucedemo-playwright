@@ -1,0 +1,13 @@
+{
+  "name": "saucedemo-playwright",
+  "version": "1.0.0",
+  "description": "End-to-end tests for the Sauce Demo practice shop, built with Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^20.0.0"
+  }
+}
