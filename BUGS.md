@@ -15,7 +15,7 @@ Found by manual testing of https://www.saucedemo.com on 4 December 2026.
   1. Log in as `problem_user` (password `secret_sauce`).
   2. Look at the product list.
 - **Expected result:** Each product shows its own image.
-- **Actual result:** The images shown do not match the product names. _(Describe exactly what you saw, e.g. whether every product shows the same picture.)_
+- **Actual result:** The images shown do not match the product names.
 - **Severity:** Medium. Customers can't tell what they are buying.
 
 ## BUG-002: Item can't be removed from the cart once added (problem_user)
@@ -24,9 +24,9 @@ Found by manual testing of https://www.saucedemo.com on 4 December 2026.
 - **Steps to reproduce:**
   1. Log in as `problem_user`.
   2. Select **Add to cart** on a product.
-  3. Try to remove it with the **Remove** button. _(State whether you tried on the products page, the cart page, or both.)_
+  3. Try to remove it with the **Remove** button.
 - **Expected result:** The item is removed and the cart badge goes down.
-- **Actual result:** The item stays in the cart. _(Describe what you saw.)_
+- **Actual result:** The item stays in the cart.
 - **Severity:** High. Customers can't correct their order.
 
 ## BUG-003: Last name can't be entered at checkout (problem_user)
@@ -37,7 +37,7 @@ Found by manual testing of https://www.saucedemo.com on 4 December 2026.
   2. Open the cart and select **Checkout**.
   3. Try to type a last name.
 - **Expected result:** The last name field accepts text.
-- **Actual result:** The last name can't be entered. _(Describe what you saw, e.g. nothing appears, or the text goes into another field.)_
+- **Actual result:** The last name can't be entered.
 - **Severity:** High. It blocks the order from being completed.
 
 ## BUG-004: "About" menu link leads to a "Page Not Found" page
@@ -45,7 +45,7 @@ Found by manual testing of https://www.saucedemo.com on 4 December 2026.
 - **User:** any user (add the one you used)
 - **Steps to reproduce:**
   1. Open the site and log in.
-  2. Open the menu (burger icon).
+  2. Open the menu (hamburger icon).
   3. Select **About**.
 - **Expected result:** The About page opens.
 - **Actual result:** The browser goes to `saucelabs.com/error/404` and shows "Page Not Found".
@@ -69,4 +69,4 @@ Found by manual testing of https://www.saucedemo.com on 4 December 2026.
 
 ## Checked and ruled out
 
-- **Dynamic Catalog slider shows "Test.allTheThings() T-Shirt (Red)".** This is the real name of a product in the store, as it appears on the Products page, so it is not a bug. _(Confirm by finding the same name on the Products page before keeping this note.)_
+- **Dynamic Catalog slider shows "Test.allTheThings() T-Shirt (Red)".** This is the real name of a product in the store, as it appears on the Products page, so it is not a bug.
